@@ -1,16 +1,17 @@
 <resources>
-    <string name="app_name">JNIDemo</string>
-    <string name="lib_name">libnative-lib.so</string>
-    <string name="jni_api">JNI · API 24+</string>
-    <string name="title_demo">JNI DEMO</string>
-    <string name="subtitle_demo">Pont Java ↔ C++ via Android NDK</string>
+    <string name="app_name">JNI Guardian</string>
+    <string name="status_label">ARCHITECTURE MONITOR</string>
+    <string name="security_ok">ENVIRONMENT: SECURE</string>
+    <string name="security_warning">ENVIRONMENT: COMPROMISED (DEBUG DETECTED)</string>
+    <string name="method_security">› checkSecurityStatus()</string>
+    <string name="blocked_msg">NATIVE EXECUTION RESTRICTED</string>
+    <string name="lib_name">libnative-lib.so (v2.0.1-defensive)</string>
+    <string name="jni_api">SECURE-NDK · API 24+</string>
+    <string name="title_demo">DEFENSIVE JNI</string>
+    <string name="subtitle_demo">Analyse et protection au niveau système (C++)</string>
     <string name="method_hello">› helloFromJNI()</string>
-    <string name="loading">Chargement…</string>
     <string name="method_fact">› factorial(10)</string>
-    <string name="calculating">Calcul en cours…</string>
     <string name="method_reverse">› reverseString(\"JNI is powerful!\")</string>
-    <string name="reversing">Inversion…</string>
     <string name="method_array">› sumArray({10, 20, 30, 40, 50})</string>
-    <string name="summing">Sommation…</string>
-    <string name="footer_info">System.loadLibrary(\"native-lib\") · CMake 3.22</string>
+    <string name="footer_info">Encapsulation Native active via CMake 3.22</string>
 </resources>
